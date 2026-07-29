@@ -1,0 +1,296 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
+/* ===========================
+   Global
+=========================== */
+
+html, body, [class*="css"] {
+    font-family: "Inter", sans-serif;
+}
+
+.stApp {
+    background: #F4F7FC;
+}
+
+/* ===========================
+   Headers
+=========================== */
+
+h1, h2, h3, h4 {
+    font-family: "Poppins", sans-serif;
+    color: #1F2937;
+    font-weight: 700;
+}
+
+p, li {
+    color: #4B5563;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg,#1E3A8A,#2563EB);
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.15);
+}
+
+/* ===========================
+   Metric Cards
+=========================== */
+
+div[data-testid="metric-container"]{
+    background:white;
+    padding:22px;
+    border-radius:18px;
+    border:1px solid #E5E7EB;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:0.25s;
+}
+
+div[data-testid="metric-container"]:hover{
+    transform:translateY(-4px);
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.stButton>button{
+
+    width:100%;
+    border:none;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(90deg,#2563EB,#3B82F6);
+
+    transition:.25s;
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea,
+.stSelectbox,
+.stNumberInput{
+
+    border-radius:10px !important;
+}
+
+/* ===========================
+   Dataframes
+=========================== */
+
+thead tr th{
+    background:#2563EB !important;
+    color:white !important;
+}
+
+tbody tr:hover{
+
+    background:#EFF6FF !important;
+}
+
+/* ===========================
+   Alerts
+=========================== */
+
+div[data-baseweb="notification"]{
+
+    border-radius:14px;
+
+    border:none;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   Horizontal Rule
+=========================== */
+
+hr{
+
+    border:none;
+
+    border-top:1px solid #E5E7EB;
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:10px;
+}
+/* ===========================================
+   HERO SECTION
+=========================================== */
+
+.hero-container{
+
+    background:linear-gradient(135deg,#2563EB,#1E40AF);
+
+    color:white;
+
+    padding:55px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    box-shadow:0 20px 45px rgba(37,99,235,.30);
+
+}
+
+.hero-container h1{
+
+    font-size:48px;
+
+    color:white;
+
+    margin-bottom:12px;
+
+}
+
+.hero-container p{
+
+    color:#E5E7EB;
+
+    font-size:20px;
+
+}
+
+
+/* ===========================================
+   FEATURE CARD
+=========================================== */
+
+.feature-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    text-align:center;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+    transition:.25s;
+
+    height:240px;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.feature-icon{
+
+    font-size:46px;
+
+    margin-bottom:20px;
+
+}
+
+
+/* ===========================================
+   CUSTOM METRIC CARD
+=========================================== */
+
+.metric-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    text-align:center;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.metric-icon{
+
+    font-size:36px;
+
+}
+
+.metric-card h2{
+
+    margin-top:15px;
+
+    margin-bottom:5px;
+
+    color:#2563EB;
+
+}
+
+.metric-card h4{
+
+    color:#6B7280;
+
+}
+
+
+/* ===========================================
+   SECTION TITLE
+=========================================== */
+
+.section-title{
+
+    margin-top:25px;
+
+    margin-bottom:20px;
+
+}
